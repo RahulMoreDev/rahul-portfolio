@@ -88,6 +88,7 @@ export const techStackHighlights = [
   { name: "Spring Boot", category: "Backend", iconColor: "text-emerald-500" },
   { name: "React", category: "Frontend", iconColor: "text-cyan-400" },
   { name: "Node.js", category: "Backend", iconColor: "text-green-500" },
+  { name: "Express.js", category: "Backend", iconColor: "text-slate-300" },
   { name: "JavaScript", category: "Language", iconColor: "text-yellow-400" },
   { name: "MySQL", category: "Database", iconColor: "text-blue-500" },
   { name: "MongoDB", category: "Database", iconColor: "text-emerald-400" },

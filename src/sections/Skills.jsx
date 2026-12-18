@@ -31,6 +31,20 @@ const SKILL_ITEMS = [
     category: 'Backend',
   },
   {
+    name: 'Express.js',
+    percent: 85,
+    icon: '⚡',
+    description: 'RESTful routing, custom middleware, file uploads & scalable API servers',
+    category: 'Backend',
+  },
+  {
+    name: 'MERN Stack',
+    percent: 86,
+    icon: '🚀',
+    description: 'Full-stack web apps built with MongoDB, Express.js, React.js & Node.js',
+    category: 'Full Stack',
+  },
+  {
     name: 'JavaScript',
     percent: 88,
     icon: '🟨',
