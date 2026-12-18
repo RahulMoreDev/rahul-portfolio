@@ -3,18 +3,11 @@ import React, { useState } from 'react';
 // Exact match to your screenshot: circular neon arc gauge cards
 const SKILL_ITEMS = [
   {
-    name: 'Java',
-    percent: 90,
-    icon: '☕',
-    description: 'Core OOP, multi-threading, collections & backend system development',
-    category: 'Backend',
-  },
-  {
-    name: 'Spring Boot',
-    percent: 88,
-    icon: '🍃',
-    description: 'RESTful web services, Spring Data JPA, MVC layered architecture',
-    category: 'Backend',
+    name: 'MERN Stack',
+    percent: 86,
+    icon: '🚀',
+    description: 'Full-stack web apps built with MongoDB, Express.js, React.js & Node.js',
+    category: 'Full Stack',
   },
   {
     name: 'React.js',
@@ -38,31 +31,17 @@ const SKILL_ITEMS = [
     category: 'Backend',
   },
   {
-    name: 'MERN Stack',
-    percent: 86,
-    icon: '🚀',
-    description: 'Full-stack web apps built with MongoDB, Express.js, React.js & Node.js',
-    category: 'Full Stack',
-  },
-  {
-    name: 'JavaScript',
-    percent: 88,
-    icon: '🟨',
-    description: 'ES6+, async/await, DOM manipulation & client-side workflows',
-    category: 'Frontend',
+    name: 'MongoDB',
+    percent: 80,
+    icon: '🍃',
+    description: 'NoSQL collections, schema design, aggregation pipelines & Mongoose',
+    category: 'Database',
   },
   {
     name: 'MySQL',
     percent: 88,
     icon: '🐬',
     description: 'Schema normalization, complex queries, indexing & ACID safety',
-    category: 'Database',
-  },
-  {
-    name: 'MongoDB',
-    percent: 80,
-    icon: '🍃',
-    description: 'NoSQL collections, schema design, aggregation pipelines & Mongoose',
     category: 'Database',
   },
   {
@@ -73,6 +52,13 @@ const SKILL_ITEMS = [
     category: 'Core CS',
   },
   {
+    name: 'REST APIs',
+    percent: 92,
+    icon: '🌐',
+    description: 'CRUD endpoints, Postman testing, HTTP protocol design & security',
+    category: 'Architecture',
+  },
+  {
     name: 'Git & GitHub',
     percent: 90,
     icon: '🔧',
@@ -80,11 +66,25 @@ const SKILL_ITEMS = [
     category: 'Tools',
   },
   {
-    name: 'REST APIs',
-    percent: 92,
-    icon: '🌐',
-    description: 'CRUD endpoints, Postman testing, HTTP protocol design & security',
-    category: 'Architecture',
+    name: 'Java',
+    percent: 90,
+    icon: '☕',
+    description: 'Core OOP, multi-threading, collections & backend system development',
+    category: 'Backend',
+  },
+  {
+    name: 'Spring Boot',
+    percent: 88,
+    icon: '🍃',
+    description: 'RESTful web services, Spring Data JPA, MVC layered architecture',
+    category: 'Backend',
+  },
+  {
+    name: 'JavaScript',
+    percent: 88,
+    icon: '🟨',
+    description: 'ES6+, async/await, DOM manipulation & client-side workflows',
+    category: 'Frontend',
   },
 ];
 
