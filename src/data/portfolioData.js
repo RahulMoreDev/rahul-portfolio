@@ -113,6 +113,28 @@ export const experience = [
 
 export const projects = [
   {
+    id: "postify-mern",
+    title: "Postify – MERN Stack Social Media Post Management Application",
+    category: "Full Stack",
+    description: "Developed a full-stack social media post management application using MongoDB, Express.js, React.js, and Node.js. The platform allows users to upload images, add captions, create posts, and manage published content through an interactive interface.",
+    longDescription: "Developed a full-stack social media post management application using MongoDB, Express.js, React.js, and Node.js. The platform allows users to upload images, add captions, create posts, and manage published content through an interactive interface.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    metrics: [
+      { label: "Architecture", value: "MERN Stack" },
+      { label: "Backend", value: "Node & Express" },
+      { label: "Database", value: "MongoDB" }
+    ],
+    features: [
+      "Image upload and caption creation for social media posts",
+      "Create and publish posts through an interactive React.js interface",
+      "Manage published content backed by Express.js, Node.js, and MongoDB"
+    ],
+    accentGradient: "from-cyan-500/30 to-blue-600/30",
+    previewType: "postify",
+    github: "",
+    liveDemo: ""
+  },
+  {
     id: "crm-app",
     title: "CRM Application",
     category: "Full Stack",

@@ -193,43 +193,49 @@ export default function Projects() {
               </div>
 
               {/* Card Actions */}
-              <div
-                style={{
-                  display: 'flex',
-                  gap: 12,
-                  paddingTop: 14,
-                  borderTop: '1px solid rgba(0, 229, 255, 0.1)',
-                }}
-              >
-                <a
-                  href={p.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-hud-secondary"
+              {((p.github && p.github !== '#') || (p.liveDemo && p.liveDemo !== '#')) && (
+                <div
                   style={{
-                    flex: 1,
-                    padding: '8px 12px',
-                    fontSize: '0.72rem',
-                    justifyContent: 'center',
+                    display: 'flex',
+                    gap: 12,
+                    paddingTop: 14,
+                    borderTop: '1px solid rgba(0, 229, 255, 0.1)',
                   }}
                 >
-                  SOURCE ⌥
-                </a>
-                <a
-                  href={p.liveDemo}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-hud-primary"
-                  style={{
-                    flex: 1,
-                    padding: '8px 12px',
-                    fontSize: '0.72rem',
-                    justifyContent: 'center',
-                  }}
-                >
-                  LIVE DEMO ↗
-                </a>
-              </div>
+                  {p.github && p.github !== '#' && (
+                    <a
+                      href={p.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-hud-secondary"
+                      style={{
+                        flex: 1,
+                        padding: '8px 12px',
+                        fontSize: '0.72rem',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      SOURCE ⌥
+                    </a>
+                  )}
+                  {p.liveDemo && p.liveDemo !== '#' && (
+                    <a
+                      href={p.liveDemo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn-hud-primary"
+                      style={{
+                        flex: 1,
+                        padding: '8px 12px',
+                        fontSize: '0.72rem',
+                        justifyContent: 'center',
+                      }}
+                    >
+                      LIVE DEMO ↗
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           ))}
         </div>

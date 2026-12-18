@@ -5,7 +5,7 @@ const JARVIS_GREETING = "J.A.R.V.I.S. Protocol active. Welcome to Rahul More's s
 
 const JARVIS_REPLIES = {
   skills: "System diagnostics report proficiency in Java, Spring Boot, React.js, Node.js, REST APIs, MySQL, and MongoDB.",
-  projects: "Rahul's active deployment files include: CRM Application, Journal Management System, Student Management System, and Bank Management System.",
+  projects: "Rahul's active deployment files include: Postify – MERN Stack Social Media Post Management Application, CRM Application, Journal Management System, Student Management System, and Bank Management System.",
   experience: "Rahul currently engineers high-performance web applications and secure RESTful services at Raveblue.",
   education: "Credentials verified: Bachelor of Computer Engineering from Sant Gadge Baba Amravati University with 8.0 CGPA.",
   hire: "Rahul is fully available for full-stack and backend roles. You may dispatch an encrypted transmission to rahulm3503@gmail.com.",

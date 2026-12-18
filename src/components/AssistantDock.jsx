@@ -114,6 +114,7 @@ function generateVisitorAssistanceResponse(text, assistantId) {
   if (
     query.includes('project') ||
     query.includes('work') ||
+    query.includes('postify') ||
     query.includes('crm') ||
     query.includes('journal') ||
     query.includes('student') ||
@@ -122,10 +123,11 @@ function generateVisitorAssistanceResponse(text, assistantId) {
     return {
       text:
         `🚀 RAHUL'S DEPLOYED PROJECT REPOSITORY:\n\n` +
-        `1. CRM Application (Full Stack): React frontend + Node.js REST API with customer lifecycle workflows and pipeline analytics.\n` +
-        `2. Journal Management System (Backend & APIs): Java & Spring Boot microservice following Controller-Service-Repository architecture, tested via Postman.\n` +
-        `3. Student Management System (Java Systems): Academic management system built with Java, Hibernate ORM, and normalized MySQL tables.\n` +
-        `4. Bank Management System (Java Systems): Secure transaction and account engine implementing core OOP principles with ACID transactional safety.\n\n` +
+        `1. Postify – MERN Stack Social Media Post Management Application (Full Stack): Built with MongoDB, Express.js, React.js, and Node.js to upload images, add captions, create posts, and manage published content.\n` +
+        `2. CRM Application (Full Stack): React frontend + Node.js REST API with customer lifecycle workflows and pipeline analytics.\n` +
+        `3. Journal Management System (Backend & APIs): Java & Spring Boot microservice following Controller-Service-Repository architecture, tested via Postman.\n` +
+        `4. Student Management System (Java Systems): Academic management system built with Java, Hibernate ORM, and normalized MySQL tables.\n` +
+        `5. Bank Management System (Java Systems): Secure transaction and account engine implementing core OOP principles with ACID transactional safety.\n\n` +
         `Would you like me to scroll down to the Projects section or open a live demonstration?`,
       actions: [
         { label: '📁 View Project Cards', type: 'scroll', target: 'projects' },

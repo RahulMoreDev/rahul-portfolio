@@ -2,7 +2,7 @@ import { personalInfo } from '../data/portfolioData';
 
 export default function About() {
   const metrics = [
-    { value: '4+', label: 'Projects Built' },
+    { value: '5+', label: 'Projects Built' },
     { value: '8.0', label: 'B.E. CGPA' },
     { value: '10+', label: 'Technologies' },
     { value: '1+ yrs', label: 'Industry Experience' },
